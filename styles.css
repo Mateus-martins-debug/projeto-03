@@ -1,0 +1,109 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    outline: none;
+    box-sizing: border-box;
+    font-family: 'roboto', sans-serif;
+}
+
+
+body {
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 100vh;
+
+
+}
+
+img {
+    margin: none;
+    width: 583px;
+}
+
+p {
+    color: white;
+    font-size: 32px;
+    font-weight: 400;
+    margin-top: none;
+    margin-bottom: 38px;
+    text-align: center;
+    line-height: 38px;
+    font-style: normal;
+
+}
+
+.input-max, .input-min {
+    background-color: rgba(255, 255, 255, 0.25);
+    border: 1px solid rgba(rgba(255, 255, 255, 0.2));
+    border-radius: 14px;
+    height: 74px;
+    width: 342;
+    padding-left: 20px;
+    font-weight: 500;
+    font-size: 40px;
+    line-height: 47px;
+    color: white;
+    opacity: 0.7;
+
+}
+
+.input-min {
+    margin-right: 62px;
+}
+
+button {
+    width: 342px;
+    height: 72px;
+    margin-top: 50px;
+    background-color: #AEC346;
+    font-size: 36px;
+    font-weight: 700;
+    color: white;
+}
+
+button {
+  position: relative;
+  overflow: hidden;
+}
+
+button::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: white;
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+button:hover::after {
+  transform: scaleX(1); /* Expande a linha inferior */
+}
+
+
+button {
+  background-color: #000; /* Fundo escuro para destacar o neon */
+  color: #fff;
+  border: 4px solid #0fa; /* Cor neon */
+  padding: 15px 30px;
+  font-size: 20px;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: all 0.3s ease; /* Suaviza o efeito ao passar o mouse */
+  
+  /* Sombra Neon Inicial (opcional) */
+  box-shadow: 0 0 10px #0fa, 0 0 20px #0fa;
+}
+
+/* Efeito ao passar o mouse (Hover) */
+button:hover {
+  background-color: #0fa;
+  color: #000;
+  /* Aumenta a intensidade do neon */
+  box-shadow: 0 0 20px #0fa, 0 0 40px #0fa, 0 0 60px #0fa;
+}
